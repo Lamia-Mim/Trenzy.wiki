@@ -435,11 +435,11 @@ Success
  
 Failure  
 - Status update fails due to database error. 
-### 3.2 Non-Functional Requirements
+#### 3.2 Non-Functional Requirements
 Non-functional requirements establish the quality characteristics of the system 
 and ensure a smooth, secure, and maintainable experience for both developers 
 and users. 
-### 3.2.1 Performance Requirements 
+##### 3.2.1 Performance Requirements 
 - Response Time: Pages should load in 2 seconds under normal conditions. 
 Checkout and cart usage should respond in 3 seconds. 
 - Scalability: The application should be able to support up to 1,000 
@@ -455,7 +455,7 @@ computer literacy and run flawlessly across modern browsers (Chrome,
 Firefox, Safari, Edge). 
 - Navigation: Customers will be able to complete standard tasks (e.g., 
 ordering) in 5 clicks or fewer. 
-### 3.2.3 Security Requirements 
+##### 3.2.3 Security Requirements 
 - Authentication & Authorization: Access control based on roles will be 
 used to distinguish admin and customer privileges. 
 - Payment Security: Stripe is used for secure payment processing; all 
@@ -463,19 +463,19 @@ payments will be processed using encrypted HTTPS channels.
 - Mention of Data Protection: Sensitive user data (passwords, personal 
 data) will be stored securely with hashing (e.g., bcrypt) and encrypted 
 links (TLS/SSL). 
-### 3.2.4 Maintainability Requirements 
+##### 3.2.4 Maintainability Requirements 
 - Code Structure: The system shall follow MVC architecture and 
 modularity in programming to facilitate debugging and future upgrade. 
 - Version Control: Versioning and collaboration will be facilitated with Git 
 and GitHub. 
 - Deployment: Vercel will be utilized for frontend deployment with CI/CD 
 pipeline support. 
-### 3.2.5 Portability Requirements 
+##### 3.2.5 Portability Requirements 
 - Browser Compatibility: The system must function on all popular 
 browsers (newest Chrome, Firefox, Safari, Edge). 
 - Device Support: The site must function well on desktops, tablets, and 
 smartphones. 
-### 3.2.6 Legal and Compliance Requirements 
+##### 3.2.6 Legal and Compliance Requirements 
 • Data Privacy: The system will adhere to standard data privacy practices, 
 such as not selling user data to third parties. 
 • Terms and Conditions: Terms of Service have to be accepted by users 
