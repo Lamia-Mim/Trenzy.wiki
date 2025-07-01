@@ -35,11 +35,11 @@ Use the sidebar or click links below to explore project documentation:
 
 | 👤 Name                | 🔗 GitHub Profile             |
 |------------------------|-------------------------------|
-| Mahmudul Hasan         | [@Aasifffff](https://github.com/Aasifffff) |
+| Lamia Islam Mim        | [@Lamia-Mim](https://github.com/Lamia-Mim) |
 | Modassir Hasan         | [@Modassir-Hasan](https://github.com/Modassir-Hasan) |
 | Syed Tashriful Alam    | [@Tashrif67](https://github.com/Tashrif67) |
 | Mahabub Ahmed          | [@Mahabub21](https://github.com/Mahabub21) |
-| Lamia Islam Mim        | [@Lamia-Mim](https://github.com/Lamia-Mim) |
+| Mahmudul Hasan         | [@Aasifffff](https://github.com/Aasifffff) |
 
 ---
 
