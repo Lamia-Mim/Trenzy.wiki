@@ -1,4 +1,8 @@
 # 📋 Software Requirements Specification (SRS)
+- Project Name : Trenzy - A Bangladeshi E-Commerce Website
+- Institution : North South University
+- Course : CSE327
+- Section : 5
 
 ## 1. Introduction
 
