@@ -1,13 +1,16 @@
 # 📌 Meeting Agenda 1 
 
-**🗓️ Date & Time:** 6 July,2025 at 10:00 PM  
-**📍 Location:** Discord
+**🗓️ Date & Time:** 5 july,2025 at 1 PM - 2 PM & 6 July,2025 at 10:15 PM - 10;45 PM
+
+**📍 Location:** NSU Central Library & Discord
 
 ---
 
 ## 👥 Meeting Chair & Note Taker
+
+
 - **Chair:** Lamia Islam Mim 
-- **Note Taker:** [Name to be added]
+- **Note Taker:** Modassir Hasan
 
 ---
 
@@ -48,3 +51,7 @@
     - ✅ Advantages
     - ⚠️ Disadvantages
   - Document them in GitHub Wiki
+
+
+![Meeting Agenda 1](https://github.com/user-attachments/assets/1f92d2d5-cd31-4db3-906f-13b0ad76f1d5)
+
