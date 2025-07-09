@@ -81,8 +81,12 @@ Refereces:
 Want to nerd out more? Here you go:
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+
 https://google.github.io/styleguide/jsguide.html
+
 https://airbnb.io/javascript/
+
 https://eslint.org/docs/latest/rules/
+
 https://prettier.io/docs/en/index.html
 
