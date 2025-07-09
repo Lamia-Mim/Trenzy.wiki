@@ -1,9 +1,12 @@
 1. Consistency:
 Consistent coding style ensures readability and maintainability across the codebase.
+
 2. Naming Conventions:
 2.1 Variables:
 camelCase, always. If your variable names look like a puzzle, just… stop. Nobody wants to play “Guess That Variable.” Also, var is dead to us. It’s const or let, end of story.
+
 ![image](https://github.com/user-attachments/assets/179207df-02c4-4877-8858-66a851bf1822)
+
 2.2 Constants
 ALL_CAPS_WITH_UNDERSCORES for anything that’s never gonna change. Put them at the top or in a config file. Don’t make people dig through your spaghetti.
 ![image](https://github.com/user-attachments/assets/46a57db0-e8f1-4ad7-9afe-9da7d6f3b289)
