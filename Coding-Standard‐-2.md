@@ -27,57 +27,59 @@ kebab-case or camelCase, whatever floats your boat. Just, please, no filenames t
 
 ![image](https://github.com/user-attachments/assets/8f8a2fcc-390e-478b-a406-99bfb9015b36)
 
-Comments & Docs
+3.Comments & Docs
 JSDoc is for “wait, what does this even do?” Inline comments are for when the code gets weird. Don’t write a whole novel—nobody’s scrolling through War and Peace to find your function.
 
 ![image](https://github.com/user-attachments/assets/0634db95-156c-45ff-ba7b-bbc2f6cfcdd0)
 
-Formatting & Indentation
+4.Formatting & Indentation
 Pick 2 spaces or 4 and stay loyal. Also, keep your lines under 100 chars—horizontal scrolling should be illegal.
 
 ![image](https://github.com/user-attachments/assets/cd8d319a-ceda-43db-b0ca-d90950552157)
 
-Error Handling
+5.Error Handling
 try-catch is your safety net. Actually use it. Don’t just catch errors and shrug. At least log it.
 
 ![image](https://github.com/user-attachments/assets/552a9bd5-0342-4782-a078-62b76448303c)
 
-Import Formatting
+6.Import Formatting
 Always ES6 imports. Third-party stuff at the top, your code underneath. And if you’re importing from a file that’s four folders deep, just… don’t.
 
 ![image](https://github.com/user-attachments/assets/a2b88c82-238f-40b4-9596-2cadf0c3511f)
 
-URL Formatting
+7URL Formatting
 REST endpoints: lowercase, hyphens. Make it readable, not a cryptic scavenger hunt.
 
 ![image](https://github.com/user-attachments/assets/68650983-e750-43cf-8486-54a2640bde82)
 
-Template Style
+8Template Style
 HTML should be tidy and indented. Inline styles are for desperate moments only—like the server’s on fire and you’ve got five minutes.
 
 ![image](https://github.com/user-attachments/assets/0f96f3c8-9cb0-4b94-8338-9e8ea4a82655)
 
-Code Readability
+9.Code Readability
 Break up monster logic into chunks. If it’s confusing, split it up. x and y are fine for math, but not for everything else.
 
 ![image](https://github.com/user-attachments/assets/3512ea36-5589-4acf-9e55-974c4ec9618f)
 
-Code Reusability
+10.Code Reusability
 Copy-paste is a shortcut to bug city. Wrap code in functions or classes and use it everywhere.
 
 ![image](https://github.com/user-attachments/assets/e322570f-663c-4fe3-9582-0928cf1a8196)
 
-Testing & QA
+11.Testing & QA
 Skipping tests? Nah. Jest, Mocha, whatever you like—just write some and cover the important stuff.
 
 ![image](https://github.com/user-attachments/assets/b18d9639-88f6-4b25-8ede-5128aac8370e)
 
-Security
+12.Security
 Never trust user input. Ever. Sanitize, validate—otherwise, congrats, your app just became a hacker’s playground. DOMPurify is clutch for frontend stuff.
 
 ![image](https://github.com/user-attachments/assets/9b90571c-fdbf-4586-bf78-b2759e5ed00e)
 
+Refereces:
 Want to nerd out more? Here you go:
+
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
 https://google.github.io/styleguide/jsguide.html
 https://airbnb.io/javascript/
