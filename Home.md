@@ -38,7 +38,7 @@ Use the sidebar or click links below to explore project documentation:
 | Lamia Islam Mim        | [@Lamia-Mim](https://github.com/Lamia-Mim) |
 | Modassir Hasan         | [@Modassir-Hasan](https://github.com/Modassir-Hasan) |
 | Syed Tashriful Alam    | [@Tashrif67](https://github.com/Tashrif67) |
-| Mahabub Ahmed          | [@Mahabub21](https://github.com/Mahabub21) |
+| Mahabub Ahmed Kowsar   | [@Mahabub21](https://github.com/Mahabub21) |
 | Mahmudul Hasan         | [@Aasifffff](https://github.com/Aasifffff) |
 
 ---
