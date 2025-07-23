@@ -22,7 +22,7 @@ It is designed to deliver a modern, secure, and responsive shopping experience t
 Use the sidebar or click links below to explore project documentation:
 
 - [📋 Software Requirements Specification (SRS)](Software-Requirements-Specification-(SRS))
-- [📋  Software Design Specification-(SDS))
+- [📋 Software Design Specification (SDS)](Software Design Specification-(SDS))
 - [🧱 Architecture](Architecture)
 - [📚 User Manual](User-Manual)
 - [💬 FAQ](FAQ)
