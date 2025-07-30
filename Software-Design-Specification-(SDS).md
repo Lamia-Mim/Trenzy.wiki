@@ -58,7 +58,100 @@ This document outlines the core design elements of **Trenzy**, including visual 
 > - The diagram helps identify which actions are performed by each type of user.
 ---
 
+## 🧩 2. Class Diagram
 
+<div align="center">
+<img width="1000" height="1000" alt="Class Diagram" src="https://github.com/user-attachments/assets/fce91339-5ea8-4282-ab59-329ad4e0c2fb" />
+
+🖊️ ***Created by: Mahmudul Hasan***
+
+</div>
+
+---
+
+###  Overview of Main Classes
+
+#### 🧑 User
+- `id`, `name`, `email`, `password`, `role` (user/admin)
+- Methods: `signUp()`, `login()`
+
+#### 🛒 Cart
+- Belongs to a `userId`
+- Contains a list of `CartItem`s
+- Methods: `addItem()`, `removeItem()`, `updateItem()`, `getTotal()`
+
+#### 📦 Order
+- Fields: `orderId`, `userId`, `items`, `totalAmount`, `deliveryAddress`, `paymentMethod`, `status`, `orderDate`
+- Methods: `placeOrder()`, `viewOrderHistory()`
+
+#### 💳 Payment
+- Related to an `orderId`
+- Handles fields like: `amount`, `method` (Stripe, Razorpay, COD), `status`
+- Method: `processPayment()`
+
+#### 🧾 CartItem
+- Holds product reference and quantity
+- Method: `updateQuantity()`
+
+#### 📚 Product
+- Describes each item with fields like: `id`, `name`, `description`, `price`, `category`, `brand`, `stock`, `imageUrl`
+
+#### 👨‍💼 Admin
+- Admins are a type of user with additional methods:
+- `addProduct()`, `deleteProduct()`, `updateOrderStatus()`
+
+---
+> 📌 **Notes**:
+  Relationships include: 
+> - 1-to-many between `User` and `Cart` / `Order`
+> - `Cart` contains many `CartItem`s 
+> - `CartItem` maps to individual `Product`s
+> - Each `Order` has one related `Payment`
+---
+
+## 🔁 3. Sequence Diagram
+
+
+<div align="center">
+<img width="1000" height="1800" alt="sequence digaram drawio" src="https://github.com/user-attachments/assets/55916b17-a22e-4655-a554-f47464fbc216" />
+</div>
+
+---
+
+### 💡 Modules Covered:
+
+#### 1. 🔐 Authentication
+- Customers and Admins initiate login or registration
+- Credentials are validated and access is granted or denied
+
+#### 2. 🛒 Product Interaction
+- Users browse product list
+- Apply filters or perform search queries
+- Add selected products to cart
+
+#### 3. 🧺 Cart Management
+- Users view or update their cart
+- Changes are saved in the backend and synced with the database
+
+#### 4. 📦 Checkout & Delivery
+- On checkout, users submit delivery details
+- Info is stored and confirmed
+
+#### 5. 💳 Payment (Stripe / COD)
+- Payment is processed via Stripe or stored as Cash on Delivery
+- Order is saved and inventory updated accordingly
+
+#### 6. 🚚 Track Order
+- Users click to track orders
+- Order status is fetched and shown
+
+#### 7. 🧑‍💼 Admin Functionalities
+- Admin login and dashboard access
+- Add/Delete Products
+- Update Order Status
+- View all Orders
+
+---
 ## 🗄️ 4. Database Schema 
 🖊️ ***Created by: Syed Tashriful Alam***
 
@@ -66,7 +159,7 @@ This document outlines the database schema design for the **Trenzy** system usin
 
 ---
 
-## 👤 User Schema
+### 👤 User Schema
 
 
 | Field     | Type     | Required | Description                    |
@@ -78,7 +171,7 @@ This document outlines the database schema design for the **Trenzy** system usin
 
 ---
 
-## 🛍️ Product Schema
+### 🛍️ Product Schema
 
 | Field        | Type    | Required | Description                                 |
 |--------------|---------|----------|---------------------------------------------|
@@ -94,7 +187,7 @@ This document outlines the database schema design for the **Trenzy** system usin
 
 ---
 
-## 📦 Order Schema
+### 📦 Order Schema
 
 | Field          | Type     | Required | Description                               |
 |----------------|----------|----------|-------------------------------------------|
@@ -109,7 +202,7 @@ This document outlines the database schema design for the **Trenzy** system usin
 
 ---
 
-## 🧑‍💼 Admin Schema
+### 🧑‍💼 Admin Schema
 
 | Field     | Type    | Required | Description              |
 |-----------|---------|----------|--------------------------|
